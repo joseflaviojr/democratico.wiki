@@ -18,6 +18,10 @@ Esta aplicação segue o mesmo padrão adotado pelo Claritate. Siga as instruç�
 
 This application adopts the same standard of the Claritate. Follow the detailed running instructions in [Claritate](https://github.com/joseflaviojr/claritate/wiki).
 
+**Comando principal da aplicação / Main command of the application:**
+
+    ./CodigoDemocratico
+
 **Observação / Notice**
 
 Copiar do [Repositório Claritate](https://github.com/joseflaviojr/claritate) os seguintes arquivos.
